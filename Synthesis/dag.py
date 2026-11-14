@@ -214,7 +214,7 @@ def ALAP_const(node_dict, maxop_per_step):
 	ASAP(node_dict)
 
 	step_dict = {}
-	min_step = inf
+	min_step = 1
 
 	for node in node_dict.values():
 		tree = traverse(node)

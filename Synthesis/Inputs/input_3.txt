@@ -1,0 +1,7 @@
+c = a+b
+d = c+a
+e = d+b
+f = e+a
+g = c+a
+h = d+b
+j = e+a
