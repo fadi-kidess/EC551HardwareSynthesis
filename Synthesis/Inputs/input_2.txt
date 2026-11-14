@@ -1,0 +1,7 @@
+Y = a+b
+Z = Y-c
+Q = b*Z
+Q = Z+b
+X = b+Z
+a = a+Z
+b = a+Z
